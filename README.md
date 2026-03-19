@@ -9,4 +9,4 @@
 | left baz      | right bazz    |
 
 
-*stryc stryc **tata** i stric*
+*stryc stryc **tata** i stryc*
