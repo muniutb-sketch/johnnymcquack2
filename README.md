@@ -6,4 +6,7 @@
 | ------------- |:-------------:|
 | left foo      | right foo     |
 | left bar      | right bar     |
-| left baz      | right baz     |
+| left baz      | right bazz    |
+
+
+*stryc stryc **tata** i stric*
